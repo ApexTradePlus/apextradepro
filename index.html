@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Join Gujarati Trader for market education, daily analysis, and risk-aware trading discussions.">
+  <title>Gujarati Trader — Market Insight, With Intention</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;
+      n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      t=b.createElement(e);t.async=!0;t.src=v;
+      s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)
+    }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','4622523921294492');
+    fbq('track','PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=4622523921294492&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #10120f;
+      --panel: #171a15;
+      --panel-soft: #1d211a;
+      --gold: #d7b875;
+      --gold-light: #f0d99f;
+      --muted: #a7a89f;
+      --line: rgba(215, 184, 117, .2);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { min-width: 320px; background: var(--ink); }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: #f6f3eb;
+      background:
+        radial-gradient(ellipse at 50% -20%, rgba(166, 132, 66, .18), transparent 52%),
+        var(--ink);
+      font-family: "DM Sans", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    .page {
+      width: min(100% - 36px, 480px);
+      margin: 0 auto;
+      padding: 28px 0 30px;
+    }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .topline::before,
+    .topline::after {
+      width: 23px;
+      height: 1px;
+      background: var(--line);
+      content: "";
+    }
+
+    .hero {
+      padding: 38px 0 30px;
+      text-align: center;
+    }
+
+    .portrait-wrap {
+      position: relative;
+      display: inline-grid;
+      width: 116px;
+      height: 116px;
+      margin-bottom: 19px;
+      place-items: center;
+      border: 1px solid rgba(240, 217, 159, .68);
+      border-radius: 50%;
+      box-shadow: 0 0 0 6px rgba(215, 184, 117, .055), 0 12px 40px rgba(0, 0, 0, .35);
+    }
+
+    .portrait {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .verified {
+      position: absolute;
+      right: 0;
+      bottom: 3px;
+      display: grid;
+      width: 27px;
+      height: 27px;
+      place-items: center;
+      border: 3px solid var(--ink);
+      border-radius: 50%;
+      color: var(--ink);
+      background: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .brand {
+      margin: 0;
+      color: var(--gold-light);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: .015em;
+    }
+
+    .gujarati {
+      display: block;
+      margin-top: 5px;
+      color: #f4f0e5;
+      font-family: "DM Sans", sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: .08em;
+    }
+
+    .eyebrow {
+      margin: 29px 0 11px;
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 410px;
+      margin: 0 auto;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(32px, 9vw, 43px);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.025em;
+    }
+
+    .intro {
+      max-width: 340px;
+      margin: 15px auto 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .join-link {
+      display: flex;
+      min-height: 58px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 27px 0 11px;
+      padding: 15px 20px;
+      border: 1px solid #e8cd8d;
+      border-radius: 8px;
+      color: #17150f;
+      background: linear-gradient(110deg, #f0d99f, #c9a65e);
+      box-shadow: 0 9px 26px rgba(0, 0, 0, .25), inset 0 1px rgba(255,255,255,.55);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .075em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+    .join-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 13px 30px rgba(0, 0, 0, .35), 0 0 24px rgba(215, 184, 117, .16);
+    }
+
+    .join-link:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 4px;
+    }
+
+    .telegram-mark {
+      display: grid;
+      width: 24px;
+      height: 24px;
+      place-items: center;
+      border: 1px solid rgba(23, 21, 15, .35);
+      border-radius: 50%;
+      font-size: 12px;
+    }
+
+    .join-note {
+      margin: 0;
+      color: #83857b;
+      font-size: 11px;
+      letter-spacing: .035em;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 4px 0 20px;
+      color: #87887f;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .divider::before,
+    .divider::after {
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+      content: "";
+    }
+
+    .benefits {
+      display: grid;
+      gap: 10px;
+    }
+
+    .benefit {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      align-items: center;
+      gap: 13px;
+      min-height: 70px;
+      padding: 13px 15px;
+      border: 1px solid rgba(255, 255, 255, .055);
+      border-radius: 10px;
+      background: linear-gradient(115deg, rgba(255,255,255,.035), rgba(255,255,255,.012));
+    }
+
+    .benefit-icon {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      color: var(--gold-light);
+      background: rgba(215, 184, 117, .06);
+      font-size: 18px;
+    }
+
+    .benefit h2 {
+      margin: 0 0 4px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .benefit p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .disclaimer {
+      margin: 23px 4px 0;
+      color: #85867e;
+      font-size: 10px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 21px;
+      padding-top: 17px;
+      border-top: 1px solid rgba(255,255,255,.07);
+      color: #77796f;
+      font-size: 10px;
+      letter-spacing: .04em;
+      text-align: center;
+    }
+
+    @media (min-width: 600px) {
+      .page { padding-top: 38px; }
+      .hero { padding-top: 46px; }
+      .portrait-wrap { width: 126px; height: 126px; }
+      .portrait { width: 108px; height: 108px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <div class="topline">Gujarati Trader</div>
+
+    <section class="hero" aria-labelledby="page-title">
+      <div class="portrait-wrap">
+        <img class="portrait"
+          src="https://uploads.onecompiler.io/447v8k97f/44jaaubcn/WhatsApp%20Image%202026-04-03%20at%2016.20.42.jpeg"
+          alt="Gujarati Trader community logo">
+        <span class="verified" aria-hidden="true">✦</span>
+      </div>
+
+      <p class="brand">Gujarati Trader</p>
+      <span class="gujarati" lang="gu">ગુજરાતી ટ્રેડર</span>
+
+      <p class="eyebrow">Clarity over noise</p>
+      <h1 id="page-title">A more considered way to follow the markets.</h1>
+      <p class="intro">Join a community sharing market perspectives, practical analysis, and risk-aware trading conversations.</p>
+
+      <a class="join-link subscribe-btn"
+        href="https://t.me/+gbSqxCmmsbwwMzI9"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Join Gujarati Trader on Telegram">
+        <span class="telegram-mark" aria-hidden="true">➤</span>
+        <span>Join the Telegram community</span>
+      </a>
+      <p class="join-note">Free to join · Open Telegram to continue</p>
+    </section>
+
+    <div class="divider">Inside the community</div>
+
+    <section class="benefits" aria-label="Community highlights">
+      <article class="benefit">
+        <div class="benefit-icon" aria-hidden="true">↗</div>
+        <div>
+          <h2>Daily market perspective</h2>
+          <p>Follow conversations around NIFTY, BANKNIFTY, and the broader market.</p>
+        </div>
+      </article>
+      <article class="benefit">
+        <div class="benefit-icon" aria-hidden="true">◎</div>
+        <div>
+          <h2>Structured trade ideas</h2>
+          <p>Explore entry, exit, and target levels as part of a considered setup.</p>
+        </div>
+      </article>
+      <article class="benefit">
+        <div class="benefit-icon" aria-hidden="true">◇</div>
+        <div>
+          <h2>Risk-aware discussions</h2>
+          <p>Put risk management and independent decision-making first.</p>
+        </div>
+      </article>
+    </section>
+
+    <p class="disclaimer">
+      Market information is for educational purposes only and is not investment advice.
+      Trading involves risk, including the possible loss of capital. Make independent,
+      informed decisions.
+    </p>
+
+    <footer>© 2026 Gujarati Trader · All rights reserved</footer>
+  </main>
+
+  <script>
+    const joinButton = document.querySelector('.subscribe-btn');
+    joinButton.addEventListener('click', function () {
+      if (typeof window.fbq === 'function') {
+        window.fbq('trackCustom', 'TelegramJoinClick', { channel: 'Gujarati Trader' });
+      }
+    });
+  </script>
+</body>
+</html>
